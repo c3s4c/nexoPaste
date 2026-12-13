@@ -1,0 +1,25 @@
+name = "nexopaste"
+account_id = "<YOUR_ACCOUNT_ID>"
+
+[vars]
+ENVIRONMENT = "production"
+BASE_URL = "https://nexopaste.nexorium.ir"
+SHORT_URL = "https://p.nexorium.ir"
+
+
+# Custom domains — both point to the same Worker.
+# nexopaste.nexorium.ir is the canonical app URL.
+# p.nexorium.ir is the short domain used for paste links.
+[[routes]]
+pattern = "nexopaste.nexorium.ir"
+custom_domain = true
+
+[[routes]]
+pattern = "p.nexorium.ir"
+custom_domain = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nexopaste"
+database_id = "<YOUR_DATABASE_ID>"
+migrations_dir = "./drizzle"

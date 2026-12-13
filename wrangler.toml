@@ -1,5 +1,9 @@
 name = "nexopaste"
-account_id = "<YOUR_ACCOUNT_ID>"
+
+# account_id is optional. Cloudflare's build environment (Workers Builds)
+# provides it, and the local CLI uses the logged-in account. Uncomment and set
+# it only if you need to target a specific account explicitly.
+# account_id = "<YOUR_ACCOUNT_ID>"
 
 [vars]
 ENVIRONMENT = "production"

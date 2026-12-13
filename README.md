@@ -75,7 +75,8 @@ yarn db:migrate:local
 
 ```toml
 name = "nexopaste"
-account_id = "<YOUR_ACCOUNT_ID>"
+# account_id is optional; Cloudflare's build environment provides it.
+# account_id = "<YOUR_ACCOUNT_ID>"
 
 [vars]
 ENVIRONMENT = "production"
@@ -97,7 +98,7 @@ database_id = "<YOUR_DATABASE_ID>"
 migrations_dir = "./drizzle"
 ```
 
-Replace `<YOUR_ACCOUNT_ID>` and `<YOUR_DATABASE_ID>` with your own values.
+Replace `<YOUR_DATABASE_ID>` with your own value.
 
 ### 4. Development
 

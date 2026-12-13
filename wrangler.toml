@@ -25,5 +25,5 @@ custom_domain = true
 [[d1_databases]]
 binding = "DB"
 database_name = "nexopaste"
-database_id = "<YOUR_DATABASE_ID>"
+database_id = "bd6295f5-3bde-4558-addb-44974eacbc2f"
 migrations_dir = "./drizzle"
